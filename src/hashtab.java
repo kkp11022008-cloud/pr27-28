@@ -94,6 +94,7 @@ public class hashtab {
         System.out.println(hashtabDelete("pear"));
         System.out.println("Поиск pear после удаления:");
         System.out.println(hashtabLookup("pear"));
+
         PriorityQueue<Integer> queue = new PriorityQueue<>();
         int[] numbers = {8, 3, 10, 1, 6, 4, 9, 2, 7, 5};
         for (int number : numbers) {
